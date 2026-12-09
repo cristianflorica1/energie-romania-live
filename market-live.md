@@ -1,4 +1,4 @@
-# Piata energie RO - date live, actualizat: 2026-12-08 20:16 UTC
+# Piata energie RO - date live, actualizat: 2026-12-09 05:32 UTC
 
 Mix energetic: indisponibil
 
