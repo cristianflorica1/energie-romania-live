@@ -1,4 +1,4 @@
-# ENTSO-E date live — actualizat: 2026-12-27 19:36 UTC (22:36 ora României)
+# ENTSO-E date live — actualizat: 2026-12-27 23:41 UTC (02:41 ora României)
 
 Eolian: date indisponibile
 Solar: date indisponibile
